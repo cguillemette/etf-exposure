@@ -1,9 +1,137 @@
 {
- "HXS": { "name": "Global X S&P 500 Index Corporate Class ETF", "proxy": "ZSP", "note": "Holds a total return swap on the S&P 500, not the stocks; shown through BMO's S&P 500 fund (ZSP)." },
- "HXS.U": { "name": "Global X S&P 500 Index Corporate Class ETF (USD)", "proxy": "ZSP", "note": "Holds a total return swap on the S&P 500, not the stocks; shown through BMO's S&P 500 fund (ZSP)." },
- "HXT": { "name": "Global X S&P/TSX 60 Index Corporate Class ETF", "proxy": "XIU", "note": "Holds a total return swap on the S&P/TSX 60, not the stocks; shown through iShares' S&P/TSX 60 fund (XIU)." },
- "HXT.U": { "name": "Global X S&P/TSX 60 Index Corporate Class ETF (USD)", "proxy": "XIU", "note": "Holds a total return swap on the S&P/TSX 60, not the stocks; shown through iShares' S&P/TSX 60 fund (XIU)." },
- "HXQ": { "name": "Global X NASDAQ-100 Index Corporate Class ETF", "proxy": "ZNQ", "note": "Global X publishes no holdings file; shown through BMO's Nasdaq-100 fund (ZNQ), which tracks the same index." },
- "HXQ.U": { "name": "Global X NASDAQ-100 Index Corporate Class ETF (USD)", "proxy": "ZNQ", "note": "Global X publishes no holdings file; shown through BMO's Nasdaq-100 fund (ZNQ), which tracks the same index." },
- "HEWB": { "name": "Global X Equal Weight Canadian Banks Index Corporate Class ETF", "proxy": "ZEB", "note": "Holds a swap, not the stocks; approximated by BMO's equal-weight banks fund (ZEB), a similar but not identical index." }
+ "HXS": {
+  "name": "Global X S&P 500 Index Corporate Class ETF",
+  "proxy": "ZSP",
+  "note": "Holds a total return swap on the S&P 500, not the stocks; shown through BMO's S&P 500 fund (ZSP)."
+ },
+ "HXS.U": {
+  "name": "Global X S&P 500 Index Corporate Class ETF (USD)",
+  "proxy": "ZSP",
+  "note": "Holds a total return swap on the S&P 500, not the stocks; shown through BMO's S&P 500 fund (ZSP)."
+ },
+ "HXT": {
+  "name": "Global X S&P/TSX 60 Index Corporate Class ETF",
+  "proxy": "XIU",
+  "note": "Holds a total return swap on the S&P/TSX 60, not the stocks; shown through iShares' S&P/TSX 60 fund (XIU)."
+ },
+ "HXT.U": {
+  "name": "Global X S&P/TSX 60 Index Corporate Class ETF (USD)",
+  "proxy": "XIU",
+  "note": "Holds a total return swap on the S&P/TSX 60, not the stocks; shown through iShares' S&P/TSX 60 fund (XIU)."
+ },
+ "HXQ": {
+  "name": "Global X NASDAQ-100 Index Corporate Class ETF",
+  "proxy": "ZNQ",
+  "note": "Global X publishes no holdings file; shown through BMO's Nasdaq-100 fund (ZNQ), which tracks the same index."
+ },
+ "HXQ.U": {
+  "name": "Global X NASDAQ-100 Index Corporate Class ETF (USD)",
+  "proxy": "ZNQ",
+  "note": "Global X publishes no holdings file; shown through BMO's Nasdaq-100 fund (ZNQ), which tracks the same index."
+ },
+ "HEWB": {
+  "name": "Global X Equal Weight Canadian Banks Index Corporate Class ETF",
+  "proxy": "ZEB",
+  "note": "Holds a swap, not the stocks; approximated by BMO's equal-weight banks fund (ZEB), a similar but not identical index."
+ },
+ "VTI": {
+  "name": "Vanguard Total Stock Market ETF",
+  "proxy": "XUU",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XUU, which tracks the S&P Total U.S. Market index (VTI tracks the CRSP U.S. Total Market; nearly the same stocks and weights)."
+ },
+ "ITOT": {
+  "name": "iShares Core S&P Total U.S. Stock Market ETF",
+  "proxy": "XUU",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XUU, which tracks the same index (S&P Total Market)."
+ },
+ "SCHB": {
+  "name": "Schwab U.S. Broad Market ETF",
+  "proxy": "XUU",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XUU, a US total-market fund (SCHB tracks the Dow Jones U.S. Broad Stock Market)."
+ },
+ "VOO": {
+  "name": "Vanguard S&P 500 ETF",
+  "proxy": "XUS",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XUS, which tracks the same index (S&P 500)."
+ },
+ "SPY": {
+  "name": "SPDR S&P 500 ETF Trust",
+  "proxy": "XUS",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XUS, which tracks the same index (S&P 500)."
+ },
+ "IVV": {
+  "name": "iShares Core S&P 500 ETF",
+  "proxy": "XUS",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XUS, which tracks the same index (S&P 500)."
+ },
+ "IEFA": {
+  "name": "iShares Core MSCI EAFE ETF",
+  "proxy": "XEF",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XEF, which tracks the same index (MSCI EAFE IMI)."
+ },
+ "VEA": {
+  "name": "Vanguard FTSE Developed Markets ETF",
+  "proxy": "VIU",
+  "note": "US-listed; no holdings file in the data. Approximated by VIU, Vanguard's FTSE developed ex North America fund (VEA also holds Canada, about 8%)."
+ },
+ "IEMG": {
+  "name": "iShares Core MSCI Emerging Markets ETF",
+  "proxy": "XEC",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XEC, which tracks the same index (MSCI Emerging Markets IMI)."
+ },
+ "VWO": {
+  "name": "Vanguard FTSE Emerging Markets ETF",
+  "proxy": "XEC",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XEC, which tracks MSCI Emerging Markets IMI (VWO tracks FTSE Emerging Markets All Cap; similar countries and stocks)."
+ },
+ "USMV": {
+  "name": "iShares MSCI USA Min Vol Factor ETF",
+  "proxy": "XMU",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XMU, which tracks the same index (MSCI USA Minimum Volatility)."
+ },
+ "ACWV": {
+  "name": "iShares MSCI Global Min Vol Factor ETF",
+  "proxy": "XMW",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XMW, which tracks the same index (MSCI All Country World Minimum Volatility)."
+ },
+ "EEMV": {
+  "name": "iShares MSCI Emerging Markets Min Vol Factor ETF",
+  "proxy": "XMM",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XMM, which tracks the same index (MSCI Emerging Markets Minimum Volatility)."
+ },
+ "EFAV": {
+  "name": "iShares MSCI EAFE Min Vol Factor ETF",
+  "proxy": "XMI",
+  "note": "US-listed; no holdings file in the data. Shown through iShares' XMI, which tracks the same index (MSCI EAFE Minimum Volatility)."
+ },
+ "GLOV": {
+  "name": "Goldman Sachs ActiveBeta World Low Vol Plus Equity ETF",
+  "proxy": "XMW",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XMW, a global minimum-volatility fund (GLOV uses its own low-volatility factor rules)."
+ },
+ "GSWO": {
+  "name": "Goldman Sachs ActiveBeta World Equity ETF",
+  "proxy": "XWD",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XWD, which tracks MSCI World (GSWO tilts the same developed-market stocks toward value, momentum, quality and low volatility)."
+ },
+ "EWC": {
+  "name": "iShares MSCI Canada ETF",
+  "proxy": "XIC",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XIC, which tracks the S&P/TSX Capped Composite (EWC holds only the large and mid caps)."
+ },
+ "QCN": {
+  "name": "Mackenzie Canadian Equity Index ETF",
+  "proxy": "XIC",
+  "note": "US-listed; no holdings file in the data. Approximated by iShares' XIC, which tracks the S&P/TSX Capped Composite (QCN tracks the Solactive Canada Broad Market; nearly the same stocks)."
+ },
+ "GLDM": {
+  "name": "SPDR Gold MiniShares Trust",
+  "proxy": "ZGLD",
+  "note": "US-listed; no holdings file in the data. Shown through BMO's ZGLD, which tracks the same index (physical gold)."
+ },
+ "SPTL": {
+  "name": "SPDR Portfolio Long Term Treasury ETF",
+  "proxy": "ZTL",
+  "note": "US-listed; no holdings file in the data. Approximated by ZTL, BMO's long-term US Treasury fund."
+ }
 }
