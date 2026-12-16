@@ -1,0 +1,49 @@
+name: Refresh holdings (fork)
+# This fork only (upstream keeps docs.yml): monthly, pull every issuer's latest holdings file,
+# validate, and commit the snapshots to main. cguillemette/portfolio (addons/portfolio-map) reads them.
+# Pull requests only run the checks.
+on:
+  schedule:
+    - cron: '17 6 1 * *'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository != 'willtheorangeguy/etf-exposure'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Refresh issuer holdings
+        if: github.event_name != 'pull_request'
+        run: npm run refresh
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - name: Commit refreshed holdings
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/data
+          if git diff --cached --quiet; then echo "No holdings changed."; exit 0; fi
+          git commit -m "data: refresh issuer holdings"
+          for attempt in 1 2 3; do
+            git push && exit 0
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase FETCH_HEAD
+          done
+          echo "Unable to push refreshed holdings after 3 attempts"
+          exit 1
