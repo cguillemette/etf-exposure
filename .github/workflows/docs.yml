@@ -14,6 +14,8 @@ concurrency:
 
 jobs:
   build:
+    # Pages + shared MkDocs deploy are upstream's; forks use refresh-fork.yml.
+    if: github.repository == 'willtheorangeguy/etf-exposure'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -90,7 +92,7 @@ jobs:
         with:
           path: out
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.repository == 'willtheorangeguy/etf-exposure'
     needs: build
     runs-on: ubuntu-latest
     permissions:

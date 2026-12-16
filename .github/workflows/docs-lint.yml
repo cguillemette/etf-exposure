@@ -6,6 +6,7 @@ permissions:
   contents: read
 jobs:
   docs:
+    if: github.repository == 'willtheorangeguy/etf-exposure'
     uses: willtheorangeguy/mkdocs/.github/workflows/docs-lint.yml@main
     with:
       # Private repo edit/source URLs require authentication.

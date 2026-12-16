@@ -1,0 +1,9 @@
+{
+ "HXS": { "name": "Global X S&P 500 Index Corporate Class ETF", "proxy": "ZSP", "note": "Holds a total return swap on the S&P 500, not the stocks; shown through BMO's S&P 500 fund (ZSP)." },
+ "HXS.U": { "name": "Global X S&P 500 Index Corporate Class ETF (USD)", "proxy": "ZSP", "note": "Holds a total return swap on the S&P 500, not the stocks; shown through BMO's S&P 500 fund (ZSP)." },
+ "HXT": { "name": "Global X S&P/TSX 60 Index Corporate Class ETF", "proxy": "XIU", "note": "Holds a total return swap on the S&P/TSX 60, not the stocks; shown through iShares' S&P/TSX 60 fund (XIU)." },
+ "HXT.U": { "name": "Global X S&P/TSX 60 Index Corporate Class ETF (USD)", "proxy": "XIU", "note": "Holds a total return swap on the S&P/TSX 60, not the stocks; shown through iShares' S&P/TSX 60 fund (XIU)." },
+ "HXQ": { "name": "Global X NASDAQ-100 Index Corporate Class ETF", "proxy": "ZNQ", "note": "Global X publishes no holdings file; shown through BMO's Nasdaq-100 fund (ZNQ), which tracks the same index." },
+ "HXQ.U": { "name": "Global X NASDAQ-100 Index Corporate Class ETF (USD)", "proxy": "ZNQ", "note": "Global X publishes no holdings file; shown through BMO's Nasdaq-100 fund (ZNQ), which tracks the same index." },
+ "HEWB": { "name": "Global X Equal Weight Canadian Banks Index Corporate Class ETF", "proxy": "ZEB", "note": "Holds a swap, not the stocks; approximated by BMO's equal-weight banks fund (ZEB), a similar but not identical index." }
+}

@@ -27,6 +27,15 @@
 
 [Open the calculator](https://williamvdg.me/etf-exposure/). Enter your ETF amounts to see each reported holding's dollar exposure and contributions across funds. GitHub Pages serves the app. GitHub Actions refreshes issuer holdings monthly without an application server or database.
 
+## Fork notes (cguillemette)
+
+- `config/proxies.json`: Global X funds with no usable holdings file, mapped to a fund on the same index with one
+  (HXS/HXS.U → ZSP and HXT/HXT.U → XIU, which hold a total return swap rather than stocks; HXQ/HXQ.U → ZNQ, which
+  publishes no holdings download; HEWB → ZEB, a similar but not identical index). `test/proxies.test.ts` checks each
+  target has holdings.
+- `.github/workflows/refresh-fork.yml` refreshes holdings monthly and commits them here; upstream's Pages/docs
+  workflows only run on willtheorangeguy/etf-exposure. Consumed by cguillemette/portfolio (`addons/portfolio-map`).
+
 ## Key Features
 
 - Search a preloaded ETF catalog, initially VCN, ZCN, and XEQT.
